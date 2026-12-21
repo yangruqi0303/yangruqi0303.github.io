@@ -67,6 +67,10 @@ article:has(.paper-figure){display:grid;grid-template-columns:30% minmax(0,1fr);
 #figure-viewer img{display:block;max-width:94vw;max-height:calc(94dvh - 84px);background:white}
 #figure-viewer button{position:absolute;bottom:calc(100% + 5px);right:0;border:none;background:transparent;color:white;font:32px/1 Arial;cursor:pointer;width:40px;height:40px}
 body:has(#figure-viewer[open]){overflow:hidden}
+#gpp .venue{display:flex;flex-wrap:wrap;align-items:center;gap:.18em 1.6em;overflow:clip;padding:.35em;margin:-.35em}
+#gpp .venue a{position:relative;text-decoration:underline;text-decoration-color:#93b9ac;text-underline-offset:.18em}
+#gpp .venue a:hover{text-decoration-color:currentColor}
+#gpp .venue a::before{content:"";position:absolute;left:-.8em;top:.2em;height:1em;border-left:1px solid #aac7bc}
 article h3{text-wrap:pretty}
 article+article{border-top:1px solid var(--line);padding-top:21px}
 article:last-child{padding-bottom:0}
@@ -216,7 +220,7 @@ aside{width:94px;margin-left:12px}
 <article id="gpp" aria-labelledby="gpp-title">
 <a class="paper-figure" href="#figure-viewer" aria-label="Enlarge figure · Global trend maps for NIRv, the DGVM ensemble, FLUXCOM and satellite-based GPP"><img data-asset="esd.webp" alt="Global trend maps for NIRv, the DGVM ensemble, FLUXCOM and satellite-based GPP" width="1886" height="1332" loading="lazy"></a>
 <div class="paper-details">
-<div class="venue">Earth System Dynamics · 2022</div>
+<div class="venue"><span>Earth System Dynamics · 2022</span> <a href="https://studio.m-anage.com/agu/fm21/meetingapp.cgi/Paper/930015" target="_blank" rel="noopener">AGU Fall Meeting 2021 (Oral)</a></div>
 <h3 id="gpp-title"><a href="https://esd.copernicus.org/articles/13/833/2022/">Divergent historical GPP trends among state-of-the-art multi-model simulations and satellite-based products</a></h3>
 <div class="authors"><strong>Ruqi&nbsp;Yang</strong>, Jun&nbsp;Wang, Ning&nbsp;Zeng, Stephen&nbsp;Sitch, Wenhan&nbsp;Tang, Matthew&nbsp;Joseph&nbsp;McGrath, Qixiang&nbsp;Cai, Di&nbsp;Liu, Danica&nbsp;Lombardozzi, Hanqin&nbsp;Tian, Atul&nbsp;K.&nbsp;Jain, Pengfei&nbsp;Han</div>
 <div class="actions">
