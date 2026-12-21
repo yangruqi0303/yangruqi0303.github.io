@@ -30,7 +30,7 @@ nav a[aria-current]:after,nav a:hover:after{transform:scaleX(1)}
 .mini{display:none}
 main{display:grid;grid-template-columns:minmax(0,1fr) 25.7%;column-gap:7.7%;padding-top:clamp(38px,4vw,58px)}
 main>section{grid-column:1}
-aside{grid-column:2;grid-row:1/6;align-self:start;position:sticky;top:calc(var(--head) + clamp(38px,4vw,58px) + 19px);margin-top:18px}
+aside{grid-column:2;grid-row:1/6;align-self:start;position:sticky;top:calc(var(--head) + clamp(38px,4vw,58px) + 31px);margin-top:30px}
 figure{margin:0}
 .portrait{display:block}
 .portrait img{display:block;width:100%;height:auto}
@@ -38,8 +38,8 @@ figcaption{margin-top:13px;font-size:.89rem;color:var(--muted);gap:6px;justify-c
 figcaption .ico{width:16px;height:16px;color:#46715f}
 h1,h2,h3,p,ul{margin:0}
 h1,h2{font-family:var(--serif);color:var(--dark);line-height:1.13}
-h1{font-size:clamp(3rem,4.5vw,3.8rem);letter-spacing:-.045em;font-weight:500;margin:0 0 19px}
-h1 span[lang="zh-Hans"]{font:500 .64em/1.2 "Songti SC","Noto Serif CJK SC",SimSun,serif;letter-spacing:normal;white-space:nowrap;display:inline-block}
+h1{--name-size:clamp(3rem,4.5vw,3.8rem);font-size:calc(var(--name-size) * .94);letter-spacing:-.045em;font-weight:500;margin:0 0 19px}
+h1 span[lang="zh-Hans"]{font:500 calc(var(--name-size) * .64)/1.2 "Songti SC","Noto Serif CJK SC",SimSun,serif;letter-spacing:normal;white-space:nowrap;display:inline-block}
 @media(max-width:540px){h1 span[lang="zh-Hans"]{display:block;width:fit-content;margin:.22em 0 0 -.45em}}
 #about{scroll-margin-top:65px;font-size:1.065rem;line-height:1.66}
 #about p+p{margin-top:13px}
@@ -95,7 +95,7 @@ h3 a{color:#182f29}
 footer{margin-top:72px;border-top:1px solid var(--line);font-size:.89rem;color:var(--muted)}
 footer .wrap{gap:22px;padding-block:25px}
 footer a:last-child{margin-left:auto}
-@media(min-width:761px) and (max-height:600px){figure{max-width:max(75px,calc((100vh - 202px) * .6665));margin-inline:auto}}
+@media(min-width:761px) and (max-height:600px){figure{max-width:max(75px,calc((100vh - 214px) * .6665));margin-inline:auto}}
 @media(max-width:970px){
 main{column-gap:5%;grid-template-columns:minmax(0,1fr) 26%}
 #about{font-size:1rem}
@@ -111,11 +111,11 @@ main{column-gap:5%;grid-template-columns:minmax(0,1fr) 26%}
 nav{gap:clamp(12px,4vw,27px)}
 nav a{font-size:.9rem}
 main{display:block;padding-top:29px}
-aside{float:right;position:static;width:clamp(108px,28%,168px);margin:12px 0 12px 19px}
+aside{float:right;position:static;width:clamp(108px,28%,168px);margin:20px 0 12px 19px}
 figcaption{display:none}
 .compact .mini{display:block}
 .mini .portrait{width:29px}
-h1{font-size:2.64rem;margin-bottom:15px}
+h1{--name-size:2.64rem;margin-bottom:15px}
 #about{line-height:1.6}
 .links{gap:10px 18px;font-size:.9rem}
 h2{font-size:1.7rem;margin-bottom:17px}
@@ -130,7 +130,7 @@ article:has(.paper-figure){display:block}
 @media(max-width:540px){
 nav a{font-size:.865rem}
 nav{gap:clamp(8px,2.8vw,15px)}
-h1{font-size:clamp(2rem,9.5vw,2.5rem)}
+h1{--name-size:clamp(2rem,9.5vw,2.5rem)}
 h2{gap:14px}
 .links{gap:10px 15px}
 #news li{grid-template-columns:74px 1fr;line-height:1.5}
