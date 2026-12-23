@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications · Ruqi Yang</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#252f2d;--dark:#163e33;--green:#11694f;--muted:#586a65;--line:#dce5df;--serif:Georgia,"Times New Roman",serif;--head:70px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head) + 23px);-webkit-text-size-adjust:100%}
+body{background:white;margin:0;color:var(--ink);font:1rem/1.64 "Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1060px,89%);margin-inline:auto}
+a{color:var(--green);text-decoration:none;text-underline-offset:.2em}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+.symbols{position:absolute;width:0;height:0}
+.ico{width:1.23em;height:1.23em;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round;fill:none;flex:none}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.bar,.brand,nav,.links,.actions,.links a,.actions a,figcaption,footer .wrap{display:flex;align-items:center}
+.bar{height:var(--head);justify-content:space-between}
+.brand{font:600 1.38rem/1 var(--serif);color:var(--dark);letter-spacing:-.035em}
+.brand:hover,nav a:hover{text-decoration:none}
+nav{gap:clamp(20px,3vw,37px);height:100%}
+nav a{font-size:.94rem;color:#414e49;position:relative;padding:9px 0}
+nav a[aria-current],nav a:hover{color:var(--green)}
+nav a:after{position:absolute;content:"";bottom:2px;left:0;right:0;height:2px;background:currentColor;transform:scaleX(0);transition:transform .15s}
+nav a[aria-current]:after,nav a:hover:after{transform:scaleX(1)}
+.mini{display:none}
+main{display:grid;grid-template-columns:minmax(0,1fr) 25.7%;column-gap:7.7%;padding-top:clamp(38px,4vw,58px)}
+main>section{grid-column:1}
+aside{grid-column:2;grid-row:1/6;align-self:start;position:sticky;top:calc(var(--head) + clamp(38px,4vw,58px) + 31px);margin-top:30px}
+figure{margin:0}
+.portrait{display:block}
+.portrait img{display:block;width:100%;height:auto}
+figcaption{margin-top:13px;font-size:.89rem;color:var(--muted);gap:6px;justify-content:center}
+figcaption .ico{width:16px;height:16px;color:#46715f}
+h1,h2,h3,p,ul{margin:0}
+h1,h2{font-family:var(--serif);color:var(--dark);line-height:1.13}
+h1{--name-size:clamp(3rem,4.5vw,3.8rem);font-size:calc(var(--name-size) * .90);letter-spacing:-.045em;font-weight:500;margin:0 0 19px}
+h1 span[lang="zh-Hans"]{font:500 calc(var(--name-size) * .64)/1.2 "Songti SC","Noto Serif CJK SC",SimSun,serif;letter-spacing:normal;white-space:nowrap;display:inline-block}
+@media(max-width:540px){h1 span[lang="zh-Hans"]{display:block;width:fit-content;margin:.22em 0 0 -.45em}}
+#about{scroll-margin-top:65px;font-size:1.065rem;line-height:1.66}
+#about p+p{margin-top:13px}
+#about p a,#news a{font-weight:500}
+strong{font-weight:600}
+.links,.actions{flex-wrap:wrap;gap:12px 26px}
+.links{margin-top:23px;font-size:.95rem}
+.links a,.actions a{gap:7px;font-weight:500}
+h2{display:flex;align-items:center;gap:20px;font-weight:500;font-size:1.94rem;letter-spacing:-.028em;margin-bottom:20px}
+h2:after{content:"";height:1px;flex:1;background:var(--line)}
+section+section{margin-top:44px}
+ul{padding:0;list-style:none}
+#news li{display:grid;grid-template-columns:95px 1fr;gap:10px;align-items:baseline}
+#news li+li{margin-top:10px}
+.news-nasa{width:1.65em;height:auto;vertical-align:middle}
+time{font-size:.89rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.correspondent{white-space:nowrap}
+.correspondence{width:1em;height:.8em;margin-left:.22em;vertical-align:.16em;color:var(--green);fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
+article{padding:0 0 21px}
+article:has(.paper-figure){display:grid;grid-template-columns:30% minmax(0,1fr);align-items:center;gap:3%}
+.paper-figure{display:block;cursor:zoom-in}
+.paper-figure img{display:block;width:100%;height:auto}
+.paper-details{overflow-wrap:anywhere}
+#figure-viewer{border:0;padding:0;background:transparent;overflow:visible;max-width:95vw;max-height:94vh}
+#figure-viewer::backdrop{background:rgba(12,26,23,.8)}
+#figure-viewer img{display:block;max-width:94vw;max-height:calc(94dvh - 84px);background:white}
+#figure-viewer button{position:absolute;bottom:calc(100% + 5px);right:0;border:none;background:transparent;color:white;font:32px/1 Arial;cursor:pointer;width:40px;height:40px}
+body:has(#figure-viewer[open]){overflow:hidden}
+#gpp .venue{display:flex;flex-wrap:wrap;align-items:center;gap:.18em 1.6em;overflow:clip;padding:.35em;margin:-.35em}
+#gpp .venue a{position:relative;text-decoration:underline;text-decoration-color:#93b9ac;text-underline-offset:.18em}
+#gpp .venue a:hover{text-decoration-color:currentColor}
+#gpp .venue a::before{content:"";position:absolute;left:-.8em;top:.2em;height:1em;border-left:1px solid #aac7bc}
+article h3{text-wrap:pretty;color:#182f29}
+article+article{border-top:1px solid var(--line);padding-top:21px}
+article:last-child{padding-bottom:0}
+.venue{font-size:.91rem;line-height:1.4;font-weight:600;color:var(--green);letter-spacing:.015em}
+h3{font:600 1.14rem/1.34 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.016em;margin:5px 0 6px}
+.authors{font-size:.91rem;line-height:1.5;color:var(--muted)}
+.authors strong{color:var(--ink)}
+.actions{gap:6px 20px;font-size:.9rem;margin-top:8px}
+.actions .ico{width:16px;height:16px}
+.records{display:grid;gap:25px}
+.records li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:17px;align-items:start;line-height:1.5}
+.records img{display:block;width:52px;height:52px;object-fit:contain;align-self:start;margin:1px auto 0;border-radius:8px}
+.records img[src$="uw.jpg"]{width:46px;height:46px;margin-top:4px;border-radius:7px}
+.records img[src$="nuist.jpg"],.records img[src$="nju.jpg"]{width:58px;height:58px;margin:-3px 0 0 -2px}
+.records img:is([src="logos/cas.jpg"],[src="logos/iap.jpg"]){width:47px;height:47px;border-radius:50%}
+.records img[src$="nasa.jpg"]{width:60px;height:50px;margin:0 0 0 -3px;border-radius:0}
+.records h3{color:#182f29;margin:0;font-size:1.09rem;letter-spacing:-.012em;text-wrap:pretty}
+.degree,.employer{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:1px 14px}
+.degree,.employer+p{margin-top:3px}
+.period,.place{font-size:.91rem;font-variant-numeric:tabular-nums;color:var(--muted)}
+.period{white-space:nowrap}
+.place{margin-top:2px}
+#experience .records{gap:24px}
+.records p{text-wrap:pretty}
+footer{margin-top:72px;border-top:1px solid var(--line);font-size:.89rem;color:var(--muted)}
+footer .wrap{gap:22px;padding-block:25px}
+footer a:last-child{margin-left:auto}
+@media(min-width:761px) and (max-height:600px){figure{max-width:max(75px,calc((100vh - 214px) * .6665));margin-inline:auto}}
+@media(max-width:970px){
+main{column-gap:5%;grid-template-columns:minmax(0,1fr) 26%}
+#about{font-size:1rem}
+.links{gap:12px 19px}
+#news li{grid-template-columns:80px 1fr}
+}
+@media(max-width:760px){
+:root{--head:60px}
+.wrap{width:min(90%,620px)}
+.brand{display:none}
+.bar{justify-content:center}
+.compact .bar{justify-content:space-between}
+nav{gap:clamp(12px,4vw,27px)}
+nav a{font-size:.9rem}
+main{display:block;padding-top:29px}
+aside{float:right;position:static;width:clamp(108px,28%,168px);margin:20px 0 12px 19px}
+figcaption{display:none}
+.compact .mini{display:block}
+.mini .portrait{width:29px}
+h1{--name-size:2.64rem;margin-bottom:15px}
+#about{line-height:1.6}
+.links{gap:10px 18px;font-size:.9rem}
+h2{font-size:1.7rem;margin-bottom:17px}
+section+section{margin-top:36px}
+footer .wrap{gap:10px;flex-wrap:wrap;justify-content:space-between}
+footer{margin-top:46px}
+}
+@media(max-width:600px){
+article:has(.paper-figure){display:block}
+.paper-figure{width:min(100%,330px);margin:0 auto 16px}
+}
+@media(max-width:540px){
+nav a{font-size:.865rem}
+nav{gap:clamp(8px,2.8vw,15px)}
+h1{--name-size:clamp(2rem,9.5vw,2.5rem)}
+h2{gap:14px}
+.links{gap:10px 15px}
+#news li{grid-template-columns:74px 1fr;line-height:1.5}
+#news li+li{margin-top:15px}
+time{font-size:.82rem}
+article{display:block;padding-bottom:23px}
+article+article{padding-top:23px}
+.actions{gap:10px 16px}
+h3{font-size:1.08rem}
+.records li{grid-template-columns:42px minmax(0,1fr);gap:12px}
+.records li img[src]{width:42px;height:42px;margin:2px 0 0}
+.records li img[src$="uw.jpg"],.records li img:is([src="logos/cas.jpg"],[src="logos/iap.jpg"]){width:38px;height:38px;margin-left:2px}
+.records h3{font-size:1.03rem}
+.records .period,.records .place{font-size:.875rem}
+.degree,.employer{flex-direction:column;gap:1px}
+.degree+.degree{margin-top:7px}
+footer .wrap{font-size:.83rem;gap:8px 15px}
+footer a:last-child{margin-left:0}
+}
+@media(max-width:425px){
+.compact nav a[href="#about"]{display:none}
+nav{justify-content:space-between;width:100%;gap:5px}
+.compact nav{width:calc(100% - 47px)}
+}
+@media(max-width:370px){
+nav{gap:4px}nav a{font-size:.8rem}.links{gap:10px;font-size:.875rem}
+aside{width:94px;margin-left:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.pub-head{display:flex;align-items:center;gap:18px;margin-bottom:20px}
+.pub-head h2{flex:1;margin:0}
+.pub-head a{display:inline-flex;align-items:center;gap:.36em;white-space:nowrap;font-size:.94rem;font-weight:500;padding:5px 0}
+.pub-head a span{font-size:1.25em;line-height:1}
+@media(max-width:540px){.pub-head{gap:10px;margin-bottom:17px}.pub-head h2{font-size:clamp(1.2rem,6vw,1.7rem);gap:9px}.pub-head a{font-size:.875rem}}
+</style>
+<style>
+.wrap{width:min(860px,89%)}
+.bar .brand{display:inline-flex}
+main.wrap{display:block;padding-top:36px}
+h1{font-size:clamp(2.25rem,5vw,3rem);margin:0}
+.titlebar{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px 20px}
+.titlebar a,.bar>a:last-child{font-size:.95rem}
+form{display:flex;gap:12px;margin:25px 0 10px}
+input,select{font:inherit;color:var(--ink);background:white;border:1px solid #bfd1ca;border-radius:5px;padding:9px 12px;min-width:0}
+input{flex:1}
+input:focus,select:focus,button:focus-visible{outline:2px solid var(--green);outline-offset:1px}
+.result{display:flex;align-items:baseline;justify-content:space-between;font-size:.9rem;color:var(--muted);margin:0 0 26px}
+button{color:var(--green);font:inherit;cursor:pointer;border:0;background:none;padding:0}
+button:hover{text-decoration:underline}
+h2{font-size:1.67rem;margin-bottom:19px}
+article{padding-bottom:18px}
+article+article{padding-top:18px}
+article h3{margin:4px 0 5px}
+[hidden]{display:none!important}
+section article:first-of-type{padding-top:0;border-top:none}
+section+section{margin-top:32px}
+@media(max-width:560px){form{flex-direction:column;gap:8px;margin-top:20px}input,select{width:100%;flex:auto}h2{font-size:1.43rem}.bar .brand{font-size:1.2rem}.bar>a:last-child{font-size:.87rem}.titlebar{align-items:center}}
+</style>
+</head>
+<body id="top">
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+<symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zM5.3 11v5.2q6.7 5.3 13.4 0V11M22 10v6.5"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7A11.5 11.5 0 0 0 8.36 23.1c.58.1.8-.25.8-.56v-2.15c-3.2.7-3.88-1.35-3.88-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.97.1-.74.4-1.25.73-1.54-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.94 10.94 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.12 3.04.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.13c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="page" viewBox="0 0 24 24"><path d="M13.5 2.5h-9v19h15v-13zM13.5 3v6h5.7M8 13h8m-8 4h6"/></symbol>
+<symbol id="project" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></symbol>
+<symbol id="paperlink" viewBox="0 0 24 24"><path d="m9.5 14.5 5-5M7.8 10 5 12.8a4.5 4.5 0 0 0 6.3 6.4l3-3M16.2 14l2.8-2.8a4.5 4.5 0 1 0-6.3-6.4l-3 3"/></symbol>
+</svg>
+<header><div class="wrap bar"><a class="brand" href="../">Ruqi Yang</a><a href="../#publications">← Back to homepage</a></div></header>
+<main class="wrap">
+<div class="titlebar"><h1>Publications</h1><a href="https://scholar.google.com/citations?hl=en&amp;user=1AYC2VwAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a></div>
+<form role="search" hidden>
+<input type="search" aria-label="Search publications" placeholder="Search titles, authors, venues or years">
+<select aria-label="Filter by publication type"><option value="">All types</option><option value="papers">Peer-reviewed papers (7)</option><option value="preprints">Preprints (2)</option><option value="reports">Technical reports (1)</option><option value="abstracts">Conference abstracts (7)</option></select>
+</form>
+<div class="result" hidden><span role="status"></span><button type="reset" hidden>Clear filters</button></div><section data-kind="papers"><h2>Peer-reviewed papers</h2><article id="ssi" aria-labelledby="ssi-title">
+<div class="venue">NeurIPS 2026</div>
+<h3 id="ssi-title">Spectral-Spatial Interpretation</h3>
+<div class="authors"><a href="https://atheavenma.github.io/">Haotian&nbsp;Ma</a>, <span class="correspondent"><strong>Ruqi&nbsp;Yang</strong><svg class="correspondence" viewBox="0 0 20 16" role="img" aria-label="Corresponding author"><title>Corresponding author</title><rect x="1.25" y="1.75" width="17.5" height="12.5" rx="1.8"/><path d="M2 3l8 6 8-6"/></svg></span>, Philip&nbsp;Townsend</div>
+<div class="actions">
+<a href="https://arxiv.org/pdf/2610.21114" target="_blank" rel="noopener" aria-label="PDF · Spectral-Spatial Interpretation"><svg class="ico" aria-hidden="true"><use href="#page"/></svg>PDF</a>
+<a href="https://github.com/yangruqi0303/Spectral-Spatial-Interpretation" target="_blank" rel="noopener" aria-label="Code · Spectral-Spatial Interpretation"><svg class="ico" aria-hidden="true"><use href="#git"/></svg>Code</a>
+<a href="https://neurips.cc/virtual/2026/loc/atlanta/poster/151939" target="_blank" rel="noopener" aria-label="NeurIPS · Spectral-Spatial Interpretation"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>NeurIPS</a>
+</div>
+</article>
+<article id="fusion" aria-labelledby="fusion-title">
+<div class="venue">Remote Sensing of Environment · 2026</div>
+<h3 id="fusion-title">Robust hyperspectral reconstruction from satellite and airborne observations via a deep hierarchical fusion network across heterogeneous scenarios</h3>
+<div class="authors">Fujiang Ji, Jiaqi Yang, Philip A. Townsend, Ting Zheng, Kyle R. Kovach, Tong Yu, <strong>Ruqi&nbsp;Yang</strong>, Ming Liu, Min Chen</div>
+<div class="actions"><a href="https://doi.org/10.1016/j.rse.2026.115385" target="_blank" rel="noopener" aria-label="Article · Robust hyperspectral reconstruction from satellite and airborne observations via a deep hierarchical fusion network across heterogeneous scenarios"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>Article</a><a href="https://github.com/UW-GCRL/SmallSat_hyperspectral_reconstruction" target="_blank" rel="noopener" aria-label="Code · Robust hyperspectral reconstruction from satellite and airborne observations via a deep hierarchical fusion network across heterogeneous scenarios"><svg class="ico" aria-hidden="true"><use href="#git"/></svg>Code</a></div>
+</article>
+<article id="traits" aria-labelledby="traits-title">
+<div class="venue">Remote Sensing of Environment · 2026</div>
+<h3 id="traits-title">Tracking seasonal variability in plant traits from spaceborne PRISMA and NEON AOP across forest types and ecoregions</h3>
+<div class="authors">Fujiang&nbsp;Ji, Ting&nbsp;Zheng, Alexey&nbsp;N.&nbsp;Shiklomanov, <strong>Ruqi&nbsp;Yang</strong>, Philip&nbsp;A.&nbsp;Townsend, Fa&nbsp;Li, Dalei&nbsp;Hao, Hamid&nbsp;Dashti, Kyle&nbsp;R.&nbsp;Kovach, Hangkai&nbsp;You, Junxiong&nbsp;Zhou, Min&nbsp;Chen</div>
+<div class="actions">
+<a href="https://www.osti.gov/servlets/purl/3013603" target="_blank" rel="noopener" aria-label="PDF · Tracking seasonal variability in plant traits from spaceborne PRISMA and NEON AOP across forest types and ecoregions"><svg class="ico" aria-hidden="true"><use href="#page"/></svg>PDF</a>
+<a href="https://doi.org/10.1016/j.rse.2025.115149" target="_blank" rel="noopener" aria-label="Article · Tracking seasonal variability in plant traits from spaceborne PRISMA and NEON AOP across forest types and ecoregions"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>Article</a>
+</div>
+</article>
+<article id="ozone" aria-labelledby="ozone-title">
+<div class="venue">Scientific Data · 2024</div>
+<h3 id="ozone-title">Parsimonious estimation of hourly surface ozone concentration across China during 2015–2020</h3>
+<div class="authors">Wenxiu Zhang, Di Liu, Hanqin Tian, Naiqin Pan, <strong>Ruqi&nbsp;Yang</strong>, Wenhan Tang, Jia Yang, Fei Lu, Buddhi Dayananda, Han Mei, Siyuan Wang, Hao Shi</div>
+<div class="actions"><a href="https://www.nature.com/articles/s41597-024-03302-3.pdf" target="_blank" rel="noopener" aria-label="PDF · Parsimonious estimation of hourly surface ozone concentration across China during 2015–2020"><svg class="ico" aria-hidden="true"><use href="#page"/></svg>PDF</a><a href="https://doi.org/10.1038/s41597-024-03302-3" target="_blank" rel="noopener" aria-label="Article · Parsimonious estimation of hourly surface ozone concentration across China during 2015–2020"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>Article</a></div>
+</article>
+<article id="emissions" aria-labelledby="emissions-title">
+<div class="venue">Carbon Balance and Management · 2023</div>
+<h3 id="emissions-title">An integrated view of correlated emissions of greenhouse gases and air pollutants in China</h3>
+<div class="authors">Xiaohui&nbsp;Lin, <strong>Ruqi&nbsp;Yang</strong>, Wen&nbsp;Zhang, Ning&nbsp;Zeng, Yu&nbsp;Zhao, Guocheng&nbsp;Wang, Tingting&nbsp;Li, Qixiang&nbsp;Cai</div>
+<div class="actions">
+<a href="https://link.springer.com/content/pdf/10.1186/s13021-023-00229-x.pdf" target="_blank" rel="noopener" aria-label="PDF · An integrated view of correlated emissions of greenhouse gases and air pollutants in China"><svg class="ico" aria-hidden="true"><use href="#page"/></svg>PDF</a>
+<a href="https://doi.org/10.1186/s13021-023-00229-x" target="_blank" rel="noopener" aria-label="Article · An integrated view of correlated emissions of greenhouse gases and air pollutants in China"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>Article</a>
+</div>
+</article>
+<article id="gpp" aria-labelledby="gpp-title">
+<div class="venue"><span>Earth System Dynamics · 2022</span> <a href="https://studio.m-anage.com/agu/fm21/meetingapp.cgi/Paper/930015" target="_blank" rel="noopener">AGU Fall Meeting 2021 (Oral)</a></div>
+<h3 id="gpp-title">Divergent historical GPP trends among state-of-the-art multi-model simulations and satellite-based products</h3>
+<div class="authors"><strong>Ruqi&nbsp;Yang</strong>, Jun&nbsp;Wang, Ning&nbsp;Zeng, Stephen&nbsp;Sitch, Wenhan&nbsp;Tang, Matthew&nbsp;Joseph&nbsp;McGrath, Qixiang&nbsp;Cai, Di&nbsp;Liu, Danica&nbsp;Lombardozzi, Hanqin&nbsp;Tian, Atul&nbsp;K.&nbsp;Jain, Pengfei&nbsp;Han</div>
+<div class="actions">
+<a href="https://esd.copernicus.org/articles/13/833/2022/esd-13-833-2022.pdf" target="_blank" rel="noopener" aria-label="PDF · Divergent historical GPP trends among state-of-the-art multi-model simulations and satellite-based products"><svg class="ico" aria-hidden="true"><use href="#page"/></svg>PDF</a>
+<a href="https://doi.org/10.5194/esd-13-833-2022" target="_blank" rel="noopener" aria-label="Article · Divergent historical GPP trends among state-of-the-art multi-model simulations and satellite-based products"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>Article</a>
+</div>
+</article>
+<article id="sinks" aria-labelledby="sinks-title">
+<div class="venue">Journal of Geophysical Research: Biogeosciences · 2021</div>
+<h3 id="sinks-title">Considerable uncertainties in simulating land carbon sinks induced by different precipitation products</h3>
+<div class="authors">Meirong Wang, Jun Wang, Qixiang Cai, Ning Zeng, Xuehe Lu, <strong>Ruqi&nbsp;Yang</strong>, Fei Jiang, Hengmao Wang, Weimin Ju</div>
+<div class="actions"><a href="https://sgos.nju.edu.cn/_upload/article/files/e9/c3/ee954be14c81af416615154d6bf0/6685e52f-8c26-46fa-9b93-c07c48fd6b4c.pdf" target="_blank" rel="noopener" aria-label="PDF · Considerable uncertainties in simulating land carbon sinks induced by different precipitation products"><svg class="ico" aria-hidden="true"><use href="#page"/></svg>PDF</a><a href="https://doi.org/10.1029/2021JG006524" target="_blank" rel="noopener" aria-label="Article · Considerable uncertainties in simulating land carbon sinks induced by different precipitation products"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>Article</a></div>
+</article></section>
+<section data-kind="preprints"><h2>Preprints</h2><article id="aeromeld" aria-labelledby="aeromeld-title">
+<div class="venue">Preprint · 2026</div>
+<h3 id="aeromeld-title">Learning Aerosol Coagulation Dynamics in Latent Space with a Scale-Covariant Neural ODE</h3>
+<div class="authors">Wenhan&nbsp;Tang, <strong>Ruqi&nbsp;Yang</strong>, Jeffrey&nbsp;H.&nbsp;Curtis, Ehsan&nbsp;Saleh, Lekha&nbsp;Patel, Peter&nbsp;A.&nbsp;Bosler, Nicole&nbsp;Riemer, Matthew&nbsp;West</div>
+<div class="actions">
+<a href="https://arxiv.org/pdf/2609.31271" target="_blank" rel="noopener" aria-label="PDF · Learning Aerosol Coagulation Dynamics in Latent Space with a Scale-Covariant Neural ODE"><svg class="ico" aria-hidden="true"><use href="#page"/></svg>PDF</a>
+<a href="https://yangruqi0303.github.io/AeroMELD-Coag-web/" target="_blank" rel="noopener" aria-label="Project Homepage · Learning Aerosol Coagulation Dynamics in Latent Space with a Scale-Covariant Neural ODE"><svg class="ico" aria-hidden="true"><use href="#project"/></svg>Project Homepage</a>
+</div>
+</article>
+<article id="carbon-neutrality" aria-labelledby="carbon-neutrality-title">
+<div class="venue">arXiv · 2021 · Withdrawn by the authors</div>
+<h3 id="carbon-neutrality-title">Decreasing emissions and increasing sink capacity to support China in achieving carbon neutrality before 2060</h3>
+<div class="authors">Pengfei Han, Ning Zeng, Wen Zhang, Qixiang Cai, <strong>Ruqi&nbsp;Yang</strong>, Bo Yao, Xiaohui Lin, Guocheng Wang, Di Liu, Yongqiang Yu</div>
+<div class="actions"><a href="https://arxiv.org/abs/2102.10871" target="_blank" rel="noopener" aria-label="arXiv record · Decreasing emissions and increasing sink capacity to support China in achieving carbon neutrality before 2060"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>arXiv</a></div>
+</article></section>
+<section data-kind="reports"><h2>Technical reports</h2><article id="p-clap" aria-labelledby="p-clap-title">
+<div class="venue">Sandia National Laboratories · SAND2026-26735 · 2026</div>
+<h3 id="p-clap-title">P-CLAP: Bridging aerosol representations across scales with physics-constrained statistical learning</h3>
+<div class="authors">Lekha Patel, Peter Andrew Bosler, Oscar Homero Diaz-Ibarra, Samantha Marie Kruse, Ryan Davis, Andrew Steyer, Devon Maddison-Corothe Maywald, Cosmin Safta, Ehsan Saleh, Saba Ghaffari, Wenhan Tang, <strong>Ruqi&nbsp;Yang</strong>, Jeffrey Curtis, Sam Frederick, Zach D’Aquino, Kyuhaeng Lee, Matthew West, Nicole Riemer</div>
+<div class="actions"><a href="https://www.osti.gov/servlets/purl/17084193" target="_blank" rel="noopener" aria-label="PDF · P-CLAP: Bridging aerosol representations across scales with physics-constrained statistical learning"><svg class="ico" aria-hidden="true"><use href="#page"/></svg>PDF</a><a href="https://www.osti.gov/biblio/17084193" target="_blank" rel="noopener" aria-label="Report · P-CLAP: Bridging aerosol representations across scales with physics-constrained statistical learning"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>Report</a></div>
+</article></section>
+<section data-kind="abstracts"><h2>Conference abstracts</h2><article id="wbf" aria-labelledby="wbf-title">
+<div class="venue">World Biodiversity Forum 2026 · WBF2026-933</div>
+<h3 id="wbf-title">Functional diversity from airborne imaging spectroscopy explains stability in GPP from flux towers</h3>
+<div class="authors">Philip Townsend, <strong>Ruqi&nbsp;Yang</strong>, Kyle Kovach, Ankur Desai, Bethany Blakely, Ting Zheng, Ryan Pavlick</div>
+<div class="actions"><a href="https://meetingorganizer.copernicus.org/WBF2026/WBF2026-933.html" target="_blank" rel="noopener" aria-label="Abstract · Functional diversity from airborne imaging spectroscopy explains stability in GPP from flux towers"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>Abstract</a></div>
+</article>
+<article id="agu-b31h-1821" aria-labelledby="agu-b31h-1821-title">
+<div class="venue">AGU Fall Meeting 2025 · B31H-1821</div>
+<h3 id="agu-b31h-1821-title">Functional Diversity from Imaging Spectroscopy Enhances Within-Season GPP Stability Across US Ecosystems</h3>
+<div class="authors"><strong>Ruqi&nbsp;Yang</strong>, Ting Zheng, Shuwen Liu, Kyle R. Kovach, Ankur R. Desai, Philip A. Townsend</div>
+<div class="actions"><a href="https://ui.adsabs.harvard.edu/abs/2025AGUFMB31H.1821Y/abstract" target="_blank" rel="noopener" aria-label="Abstract · Functional Diversity from Imaging Spectroscopy Enhances Within-Season GPP Stability Across US Ecosystems"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>Abstract</a></div>
+</article>
+<article id="agu-gc24a-07" aria-labelledby="agu-gc24a-07-title">
+<div class="venue">AGU Fall Meeting 2025 · GC24A-07</div>
+<h3 id="agu-gc24a-07-title">Foliar functional traits from EMIT: large-scale mapping using spaceborne imaging spectroscopy</h3>
+<div class="authors">Shuwen Liu, Ting Zheng, Zhiwei Ye, Ethan Shafron, Kyle R. Kovach, Zhihui Wang, <strong>Ruqi&nbsp;Yang</strong>, Ryan Pavlick, Philip A. Townsend</div>
+<div class="actions"><a href="https://ui.adsabs.harvard.edu/abs/2025AGUFMGC24A..07L/abstract" target="_blank" rel="noopener" aria-label="Abstract · Foliar functional traits from EMIT: large-scale mapping using spaceborne imaging spectroscopy"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>Abstract</a></div>
+</article>
+<article id="agu-b22f-04" aria-labelledby="agu-b22f-04-title">
+<div class="venue">AGU Fall Meeting 2024 · B22F-04</div>
+<h3 id="agu-b22f-04-title">Relating Foliar Traits and Functional Diversity to Flux Tower GPP Using Imaging Spectroscopy</h3>
+<div class="authors">Philip A. Townsend, <strong>Ruqi&nbsp;Yang</strong>, Ting Zheng, Bethany Blakely, Kyle R. Kovach, Fabian Schneider, Ankur R. Desai, Ryan Pavlick</div>
+<div class="actions"><a href="https://ui.adsabs.harvard.edu/abs/2024AGUFMB22F...04T/abstract" target="_blank" rel="noopener" aria-label="Abstract · Relating Foliar Traits and Functional Diversity to Flux Tower GPP Using Imaging Spectroscopy"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>Abstract</a></div>
+</article>
+<article id="agu-b33a-1529" aria-labelledby="agu-b33a-1529-title">
+<div class="venue">AGU Fall Meeting 2024 · B33A-1529</div>
+<h3 id="agu-b33a-1529-title">Seasonal variations of plant traits from PRISMA hyperspectral imagery over multiple ecological functional areas</h3>
+<div class="authors">Fujiang Ji, Ting Zheng, <strong>Ruqi&nbsp;Yang</strong>, Kyle R. Kovach, Philip A. Townsend, Hamid Dashti, Min Chen</div>
+<div class="actions"><a href="https://ui.adsabs.harvard.edu/abs/2024AGUFMB33A.1529J/abstract" target="_blank" rel="noopener" aria-label="Abstract · Seasonal variations of plant traits from PRISMA hyperspectral imagery over multiple ecological functional areas"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>Abstract</a></div>
+</article>
+<article id="agu-b44c-06" aria-labelledby="agu-b44c-06-title">
+<div class="venue">AGU Fall Meeting 2023 · B44C-06</div>
+<h3 id="agu-b44c-06-title">Foliar traits from imaging spectroscopy inform variation in GPP and NEE from flux towers</h3>
+<div class="authors"><strong>Ruqi&nbsp;Yang</strong>, Ting Zheng, Kyle R. Kovach, Ryan Pavlick, Ankur R. Desai, Philip A. Townsend</div>
+<div class="actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=1AYC2VwAAAAJ&amp;citation_for_view=1AYC2VwAAAAJ:YsMSGLbcyi4C" target="_blank" rel="noopener" aria-label="Google Scholar · Foliar traits from imaging spectroscopy inform variation in GPP and NEE from flux towers"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>Google Scholar</a></div>
+</article>
+<article id="agu-a15k-1788" aria-labelledby="agu-a15k-1788-title">
+<div class="venue">AGU Fall Meeting 2021 · A15K-1788</div>
+<h3 id="agu-a15k-1788-title">On the estimation of BTH fossil fuel emissions based on a Bayesian inversion system: OSSE experiments using dense observation network</h3>
+<div class="authors">Wenhan Tang, Zhiqiang Liu, Ning Zeng, <strong>Ruqi&nbsp;Yang</strong>, Pengfei Han</div>
+<div class="actions"><a href="https://ui.adsabs.harvard.edu/abs/2021AGUFM.A15K1788T/abstract" target="_blank" rel="noopener" aria-label="Abstract · On the estimation of BTH fossil fuel emissions based on a Bayesian inversion system: OSSE experiments using dense observation network"><svg class="ico" aria-hidden="true"><use href="#paperlink"/></svg>Abstract</a></div>
+</article></section></main>
+<footer><div class="wrap"><span>© 2026 Ruqi Yang</span><a href="#top">Back to top</a></div></footer>
+<script>
+const form=document.querySelector('form'), query=form.querySelector('input'), kind=form.querySelector('select');
+const result=document.querySelector('.result'), reset=result.querySelector('button');
+const normalize=s=>s.toLowerCase().replace(/\s+/g,' ').trim();
+const sections=[...document.querySelectorAll('section')];
+function filter(){
+ const terms=normalize(query.value).split(' ');
+ let count=0;
+ for(const section of sections){
+  let shown=0;
+  const match=!kind.value||section.dataset.kind===kind.value;
+  for(const item of section.querySelectorAll('article')){
+   const text=normalize(item.textContent);
+   item.hidden=!match||!terms.every(term=>text.includes(term));
+   if(!item.hidden)shown++;
+  }
+  section.hidden=shown===0;
+  count+=shown;
+ }
+ result.querySelector('span').textContent=count===0?'No matching publications':count===1?'1 result':count+' results';
+ reset.hidden=!query.value&&!kind.value;
+}
+form.onsubmit=e=>e.preventDefault();
+query.oninput=kind.onchange=filter;
+reset.onclick=()=>{form.reset();filter();query.focus()};
+form.hidden=result.hidden=false;
+window.addEventListener('pageshow',filter);
+filter();
+</script>
+</body></html>
