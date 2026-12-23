@@ -165,6 +165,11 @@ aside{width:94px;margin-left:12px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
+.pub-head{display:flex;align-items:center;gap:18px;margin-bottom:20px}
+.pub-head h2{flex:1;margin:0}
+.pub-head a{display:inline-flex;align-items:center;gap:.36em;white-space:nowrap;font-size:.94rem;font-weight:500;padding:5px 0}
+.pub-head a span{font-size:1.25em;line-height:1}
+@media(max-width:540px){.pub-head{gap:10px;margin-bottom:17px}.pub-head h2{font-size:clamp(1.2rem,6vw,1.7rem);gap:9px}.pub-head a{font-size:.875rem}}
 </style>
 </head>
 <body>
@@ -203,7 +208,7 @@ aside{width:94px;margin-left:12px}
 <li><time datetime="2026-05">May 2026</time><span>Joined <strong>Google</strong> as a Ph.D. Software Engineering Intern&nbsp;<span aria-hidden="true">🧑‍💻</span> in Sunnyvale, CA.</span></li>
 <li><time datetime="2025-06">Jun 2025</time><span>Received the <strong>NASA FINESST award</strong>&nbsp;<img class="news-nasa" data-asset="logos/nasa.jpg" alt="" width="200" height="167"> in Earth Science.</span></li>
 </ul></section>
-<section id="publications"><h2>Selected Publications</h2>
+<section id="publications"><div class="pub-head"><h2>Selected Publications</h2><a href="publications/">View All <span aria-hidden="true">→</span></a></div>
 <article id="ssi" aria-labelledby="ssi-title">
 <a class="paper-figure" href="#figure-viewer" aria-label="Enlarge figure · Comic about identifying a painted bunting using both color and location"><img data-asset="ssi.webp" alt="Comic about identifying a painted bunting using both color and location" width="1890" height="952" loading="lazy"></a>
 <div class="paper-details">
